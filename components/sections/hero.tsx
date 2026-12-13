@@ -77,7 +77,7 @@ const Crosshair = ({ container }: { container: React.RefObject<HTMLElement | nul
 
 const specs = [
   { k: "Role", v: siteConfig.role },
-  { k: "Experience", v: "3+ years" },
+  { k: "Experience", v: siteConfig.experience },
   { k: "Stack", v: "React · Next.js · TypeScript" },
   { k: "Based in", v: `${siteConfig.location} · ${siteConfig.timezone}` },
 ];

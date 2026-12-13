@@ -44,7 +44,7 @@ export default function OpengraphImage() {
 
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <span style={{ color: "#8e99a8", fontSize: 24 }}>
-            LMS, exam portals and client web apps · 3+ years
+            LMS, exam portals and client web apps · {siteConfig.experience}
           </span>
           <span
             style={{

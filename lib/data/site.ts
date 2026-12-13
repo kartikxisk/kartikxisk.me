@@ -3,11 +3,13 @@
 export const siteConfig = {
   name: "Kartik Kumar",
   shortName: "Kartik",
-  url: "https://kartikxisk.me",
+  url: "https://www.kartikxisk.me",
   role: "Frontend Engineer",
+  /** Years of professional experience, shown in hero, meta and OG image. */
+  experience: "4+ years",
   roles: ["Frontend Engineer", "React / Next.js", "LMS & Ed-tech Platforms"],
   description:
-    "Frontend engineer with 3+ years building LMS platforms, exam portals and client web apps with React, Next.js and TypeScript.",
+    "Frontend engineer with 4+ years building LMS platforms, exam portals and client web apps with React, Next.js and TypeScript.",
   email: "ki.kartik11@gmail.com",
   phone: "+91 87438 70095",
   phoneRaw: "+918743870095",

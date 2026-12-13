@@ -22,13 +22,6 @@ export const articles: Article[] = [
   },
   {
     title:
-      "I built an Instagram mass tagging tool with Electron and Puppeteer — here's what I learned",
-    url: "https://kartikxisk.medium.com/i-built-an-instagram-mass-tagging-tool-with-electron-and-puppeteer-heres-what-i-learned-c09d64ae1914",
-    date: "May 2026",
-    topic: "Automation",
-  },
-  {
-    title:
       "How to use different Git credentials for different projects on the same machine",
     url: "https://kartikxisk.medium.com/how-to-use-different-git-credentials-for-different-projects-on-the-same-machine-b18630c1487e",
     date: "Jan 2026",

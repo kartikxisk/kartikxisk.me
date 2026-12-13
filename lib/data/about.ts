@@ -24,7 +24,7 @@ export const aboutFacts: { k: string; v: string }[] = [
 ];
 
 export const aboutStats: Stat[] = [
-  { value: "4", label: "Years shipping", note: "2022 — present" },
+  { value: "4+", label: "Years shipping", note: "2022 — present" },
   { value: "6,052", label: "Commits at work", note: "11 repositories" },
   { value: "10", label: "Systems in production", note: "LMS, exams, portals" },
   { value: "20+", label: "Projects delivered", note: "work and client" },

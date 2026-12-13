@@ -20,6 +20,21 @@ export const projectTabs: { label: string; value: ProjectType | "all" }[] = [
 
 export const projectsData: Project[] = [
   {
+    title: "Delhiverse",
+    subtitle: "3D Digital Twin of Delhi in the Browser",
+    description:
+      "An interactive 3D map of the whole National Capital Territory rendered in real time with three.js — 1.57 million buildings, 32,800 km of roads and the full Delhi Metro, all built from open geodata through a Python and DuckDB pipeline. Every building shows where its data came from.",
+    tech: ["three.js", "WebGL", "Vite", "Python", "DuckDB", "OpenStreetMap"],
+    features: [
+      "1.57M buildings rendered in real time",
+      "12 Metro lines, 291 stations, real sun position by IST",
+      "Search 7,473 places in English and Hindi",
+    ],
+    image: "/images/project/delhiverse.png",
+    type: "project",
+    gitUrl: "https://github.com/kartikxisk/delhiverse-3d",
+  },
+  {
     title: "Crysta",
     subtitle: "B2B E-Commerce & Quotation Platform",
     description:
@@ -167,28 +182,5 @@ export const projectsData: Project[] = [
     image: "/images/project/groupsgyani.png",
     type: "project",
     liveUrl: "https://groupsgyani.org/",
-  },
-  {
-    title: "Library Management System",
-    subtitle: "Full-Stack Library Solution",
-    description:
-      "A comprehensive library management solution with real-time book tracking, user management, and AJAX-based interactions.",
-    tech: [
-      "Java",
-      "JSP",
-      "HTML/CSS",
-      "Bootstrap 4",
-      "jQuery",
-      "AJAX",
-      "Oracle 10g",
-    ],
-    features: [
-      "Real-time book tracking",
-      "User management",
-      "Optimized database schema",
-    ],
-    image: "/images/project/library.png",
-    type: "project",
-    gitUrl: "https://github.com/kartikxisk/library-management-system",
   },
 ];
