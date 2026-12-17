@@ -14,6 +14,8 @@ export const siteConfig = {
   email: "ki.kartik11@gmail.com",
   phone: "+91 87438 70095",
   phoneRaw: "+918743870095",
+  /** Same number, digits only, for wa.me links. */
+  whatsapp: "918743870095",
   location: "Delhi, India",
   timezone: "IST · UTC+5:30",
   pronouns: "he/him",

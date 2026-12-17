@@ -30,6 +30,7 @@ export const kinds: Kind[] = [
       { id: "enquiries", label: "brings in enquiries", project: "vmd" },
       { id: "languages", label: "works in two languages", project: "vedang" },
       { id: "video", label: "shows work in video", project: "lastclicks" },
+      { id: "bookings", label: "takes booking requests", project: "sudoedits" },
     ],
   },
   {
@@ -39,6 +40,7 @@ export const kinds: Kind[] = [
     needs: [
       { id: "roles", label: "limits who sees what", project: "evaluation" },
       { id: "reports", label: "exports clean reports", project: "console" },
+      { id: "costs", label: "compares running costs", project: "tkexcel" },
     ],
   },
   {

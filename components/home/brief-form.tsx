@@ -56,6 +56,8 @@ export const BriefForm = () => {
   const message = compose(sentence, answers);
   const mailto = `mailto:${siteConfig.email}?subject=${encodeURIComponent(`Brief: ${kind.label}`)}&body=${encodeURIComponent(message)}`;
 
+  const whatsapp = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(message)}`;
+
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(message);
@@ -68,13 +70,7 @@ export const BriefForm = () => {
   return (
     <section id="brief" aria-labelledby="brief-title" className="relative isolate flex flex-col overflow-hidden bg-night">
       <div className="wrap order-2 pb-16 pt-12 lg:order-none lg:py-28">
-        <form
-          className="max-w-xl"
-          onSubmit={(event) => {
-            event.preventDefault();
-            window.location.href = mailto;
-          }}
-        >
+        <form className="max-w-xl" onSubmit={(event) => event.preventDefault()}>
           <h2 id="brief-title" className="text-lg font-normal leading-7 text-chalk-2 font-sans">
             Send me your brief
           </h2>
@@ -110,13 +106,25 @@ export const BriefForm = () => {
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <button type="submit" className="h-12 rounded-lg bg-chalk px-5 font-medium text-ink transition-colors duration-150 hover:bg-white">
-              Open it as an email
-            </button>
+            <a
+              href={whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex h-12 items-center rounded-lg bg-chalk px-5 font-medium text-ink transition-colors duration-150 hover:bg-white"
+            >
+              Send on WhatsApp
+              <span className="sr-only">, opens in a new tab</span>
+            </a>
+            <a
+              href={mailto}
+              className="flex h-12 items-center rounded-lg border border-chalk/10 bg-night-3 px-5 font-medium transition-colors duration-150 hover:bg-[#28333a]"
+            >
+              Send by email
+            </a>
             <button
               type="button"
               onClick={copy}
-              className="h-12 rounded-lg border border-chalk/10 bg-night-3 px-5 font-medium transition-colors duration-150 hover:bg-[#28333a]"
+              className="h-12 text-chalk-2 underline sm:px-2 decoration-chalk/30 underline-offset-4 transition-colors duration-150 hover:text-chalk hover:decoration-chalk"
             >
               {copied === "yes" ? "Copied" : "Copy the text"}
             </button>
@@ -135,7 +143,7 @@ export const BriefForm = () => {
             </a>
           </p>
           <p>
-            <span className="block text-chalk-2">Phone</span>
+            <span className="block text-chalk-2">Phone and WhatsApp</span>
             <a href={`tel:${siteConfig.phoneRaw}`} className={contact}>
               {siteConfig.phone}
             </a>

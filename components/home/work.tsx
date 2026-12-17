@@ -73,6 +73,10 @@ export const Work = () => (
         <Entry project={projectById.vmd} sizes={half} />
         <Entry project={projectById.evaluation} sizes={half} />
       </div>
+      <div className="mt-20 grid gap-x-12 gap-y-20 md:mt-28 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        <Entry project={projectById.tkexcel} sizes={half} />
+        <Entry project={projectById.sudoedits} sizes={half} />
+      </div>
 
       <ul className="mt-20 border-t border-ink/10 md:mt-28">
         {otherWork.map((item) => (
