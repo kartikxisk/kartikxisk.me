@@ -1,40 +1,18 @@
-import type { Metadata } from "next";
-import { Archivo, IBM_Plex_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
 import { siteConfig } from "@/lib/data/site";
+import { services } from "@/lib/data/services";
 import "./globals.css";
 
-const archivo = Archivo({
-  variable: "--font-archivo",
-  subsets: ["latin"],
-  display: "swap",
-});
+const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], display: "swap" });
+const instrument = Instrument_Sans({ variable: "--font-instrument", subsets: ["latin"], display: "swap" });
 
-const plexMono = IBM_Plex_Mono({
-  variable: "--font-plex-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
-
-const title = `${siteConfig.name} — ${siteConfig.role}`;
+const title = `${siteConfig.name}, freelance web developer in Delhi`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: {
-    default: title,
-    template: `%s — ${siteConfig.name}`,
-  },
+  title: { default: title, template: `%s | ${siteConfig.name}` },
   description: siteConfig.description,
-  keywords: [
-    "Frontend Engineer",
-    "React Developer",
-    "Next.js Developer",
-    "TypeScript",
-    "LMS Developer",
-    "SCORM",
-    "Delhi",
-    "Kartik Kumar",
-  ],
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   alternates: { canonical: "/" },
@@ -46,17 +24,11 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description: siteConfig.description,
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large" },
-  },
+  twitter: { card: "summary_large_image", title, description: siteConfig.description },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
 };
+
+export const viewport: Viewport = { themeColor: "#0b1014" };
 
 const personSchema = {
   "@context": "https://schema.org",
@@ -68,47 +40,24 @@ const personSchema = {
   telephone: siteConfig.phoneRaw,
   address: { "@type": "PostalAddress", addressLocality: "Delhi", addressCountry: "IN" },
   sameAs: [siteConfig.github, siteConfig.linkedin, siteConfig.medium],
-  knowsAbout: [
-    "React",
-    "Next.js",
-    "TypeScript",
-    "Node.js",
-    "LMS",
-    "SCORM",
-    "Web performance",
-    "Technical SEO",
-    "Web accessibility",
-  ],
-  seeks: siteConfig.availability.open
-    ? { "@type": "Demand", name: "Frontend engineering roles and freelance projects" }
-    : undefined,
+  makesOffer: services.map((service) => ({
+    "@type": "Offer",
+    itemOffered: { "@type": "Service", name: service.name, description: service.detail },
+  })),
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="" />
-        <link
-          rel="stylesheet"
-          href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-        />
-      </head>
-      <body
-        className={`${archivo.variable} ${plexMono.variable} bp-grain antialiased`}
-      >
-        <a href="#main" className="skip-link u-label tap-44 flex items-center bg-[var(--accent)] px-4 text-[var(--ink-900)]">
+    <html lang="en" className={`${bricolage.variable} ${instrument.variable}`}>
+      <body>
+        <a
+          href="#main"
+          className="sr-only z-50 rounded-lg bg-chalk px-4 py-3 text-ink focus:not-sr-only focus:absolute focus:left-4 focus:top-4"
+        >
           Skip to content
         </a>
         {children}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-        />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
       </body>
     </html>
   );

@@ -1,38 +1,58 @@
 # kartikxisk.me
 
-Personal site for Kartik Kumar — frontend engineer, Delhi.
+Portfolio of Kartik Kumar, freelance web developer in Delhi.
 
-## Design
+## Idea
 
-Blueprint / technical-drawing direction: ink-slate paper with a drafting grid,
-a single drafting-amber accent, mono metadata labels, numbered sheets and
-dimension-line stats. No gradients, no glowing cards, no centered pill badges.
+The first screen is a sentence the visitor completes: "I need a wholesale store that
+takes bulk quotes". Central Delhi sits behind it at night. Each choice flies the camera
+to a building, lights it, and shows the closest project already built. The same sentence
+is waiting in the brief form at the end of the page.
 
-Motion is scroll-driven — wipe reveals, a drawn revision scale, horizontal
-tickers tied to vertical scroll, and project sheets that pin and stack. Every
-motion primitive checks `prefers-reduced-motion` and falls back to a static
-render.
+Clients are the main readers, so the home page talks about what each project does for a
+business. Recruiters get `/recruiters`.
 
-## Stack
+## Design rules
 
-- Next.js 16 (App Router) · React 19 · TypeScript
-- Tailwind CSS v4 with CSS custom-property tokens in `app/globals.css`
-- Motion (`motion/react`) for scroll animation
-- Archivo (display) + IBM Plex Mono (data/labels) via `next/font`
+- Night for the first and last screens, paper in between. Tokens live in `app/globals.css`.
+- Lamp yellow marks what is selected and nothing else.
+- Bricolage Grotesque for headings, Instrument Sans for everything else.
+- Motion only explains a change. The city draws a frame when something changes and is
+  otherwise idle.
 
 ## Layout
 
 ```
-app/                 routes, metadata, OG image, robots, sitemap, 404
-components/ui/       blueprint.tsx (surfaces), reveal.tsx (scroll motion)
-components/sections/ one file per sheet: hero, about, skills, experience,
-                     projects, education, contact
-lib/data/            all copy and content — edit here, not in components
+app/                 home page, /recruiters, metadata, share image, 404
+components/home/     hero, brief sentence, work, services, brief form
+components/city/     engine.ts (WebGL2, no 3D library) and its React wrapper
+components/site/     navigation and footer
+lib/data/            all copy and content, edit here
+scripts/             bake-city.mjs
+public/city/         baked city data and still pictures
 ```
 
-Content lives entirely in `lib/data/`. `site.ts` holds identity, availability
-and title-block metadata; `work.ts` holds the systems shipped at work;
-`projects.ts` holds client and personal builds.
+## Common edits
+
+- Add a project: `lib/data/projects.ts`, then point a need at it in `lib/data/brief.ts`.
+- Show the résumé button: add `public/resume.pdf` and set `resumeUrl` in `lib/data/site.ts`.
+
+## The city
+
+`public/city/delhi.bin` holds about 12,000 real buildings and the main streets around
+Connaught Place, taken from [Delhiverse](https://github.com/kartikxisk/delhiverse-3d).
+Rebuild it with a local copy of that project and its data:
+
+```bash
+node scripts/bake-city.mjs ../delhiverse
+```
+
+The still pictures in `public/city/` are captures of the same scene. They show first, and
+stay if WebGL2 is missing or the visitor is saving data. Window lights are drawn, not
+measured.
+
+Map data © OpenStreetMap contributors (ODbL), Google Open Buildings (CC BY 4.0),
+Microsoft Building Footprints (ODbL), Overture Maps Foundation.
 
 ## Develop
 
@@ -42,10 +62,3 @@ npm run dev      # http://localhost:3000
 npm run build
 npm run lint
 ```
-
-## Notes
-
-- Set `siteConfig.resumeUrl` (e.g. `/resume.pdf`) to switch the résumé CTA on;
-  it stays hidden while empty so there is no dead link.
-- Toggle `siteConfig.availability.open` to remove every "open to work" stamp.
-- Project screenshots live in `public/images/project/`, captured at 1600px wide.

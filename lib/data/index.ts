@@ -1,21 +1,10 @@
 export { siteConfig } from "./site";
-export { projectsData, projectTabs } from "./projects";
+export { projects, projectById, otherWork, type Project } from "./projects";
+export { kinds, briefSentence, type Kind, type Need } from "./brief";
+export { services, steps } from "./services";
 export { experienceData } from "./experience";
 export { educationData, certifications } from "./education";
-export { skillCategories, deviconMap, lucideSkillIconMap } from "./skills";
-export { aboutStats, aboutIntro, aboutFacts } from "./about";
-export { navItems, sheetNo } from "./navigation";
-export { workSystems, workTotals } from "./work";
-export { services } from "./services";
+export { skillCategories } from "./skills";
+export { aboutFacts } from "./about";
+export { workSystems } from "./work";
 export { articles } from "./writing";
-
-export type { SiteConfig } from "./site";
-export type { Project, ProjectType } from "./projects";
-export type { ExperienceItem } from "./experience";
-export type { EducationItem, Certification } from "./education";
-export type { SkillCategory } from "./skills";
-export type { Stat } from "./about";
-export type { WorkSystem } from "./work";
-export type { Service } from "./services";
-export type { Article } from "./writing";
-export type { NavItem } from "./navigation";

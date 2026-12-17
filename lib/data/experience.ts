@@ -26,8 +26,8 @@ export const experienceData: ExperienceItem[] = [
       "Designed and developed Cyberyami Job and Compete module (including CTF integration), Micro Learning module, Partner Portal, and Community Forum",
       "Worked on the LevelUp Certification Exam Portal, a Windows-based examination application with integrated proctoring",
       "Developed and maintained LMS platforms for colleges and universities",
-      "Redesigned a legacy web application using React and Next.js, resulting in a {{75% reduction}} in code complexity",
-      "Built reusable components achieving {{50% reduction}} in development time",
+      "Redesigned a legacy web application using React and Next.js, resulting in a 75% reduction in code complexity",
+      "Built reusable components achieving 50% reduction in development time",
     ],
   },
   {

@@ -4,12 +4,13 @@ export const siteConfig = {
   name: "Kartik Kumar",
   shortName: "Kartik",
   url: "https://www.kartikxisk.me",
-  role: "Frontend Engineer",
+  role: "Freelance web developer",
+  /** Title used where recruiters are the readers. */
+  jobTitle: "Senior Software Developer",
   /** Years of professional experience, shown in hero, meta and OG image. */
   experience: "4+ years",
-  roles: ["Frontend Engineer", "React / Next.js", "LMS & Ed-tech Platforms"],
   description:
-    "Frontend engineer with 4+ years building LMS platforms, exam portals and client web apps with React, Next.js and TypeScript.",
+    "Kartik Kumar builds online stores, business websites, portals and learning platforms from Delhi. Write your brief in one sentence and see the closest thing already built.",
   email: "ki.kartik11@gmail.com",
   phone: "+91 87438 70095",
   phoneRaw: "+918743870095",
@@ -20,19 +21,13 @@ export const siteConfig = {
   medium: "https://kartikxisk.medium.com",
   linkedin: "https://linkedin.com/in/kartikxisk",
   repo: "https://github.com/kartikxisk/kartikxisk.me",
-  /** Drop a PDF at public/resume.pdf to switch the resume CTA on. */
+  /** Put a PDF at public/resume.pdf and set "/resume.pdf" here to show the résumé button. */
   resumeUrl: "",
-  /** Drives the availability stamp in the header, hero and contact block. */
+  /** Shown on the recruiters page. */
   availability: {
     open: true,
     label: "Open to work",
     detail: "Full-time and freelance · Delhi NCR or Noida · hybrid or remote",
-  },
-  /** Title-block metadata, drawing-sheet style. */
-  sheet: {
-    drawing: "PORTFOLIO / 2026",
-    revision: "REV 03",
-    scale: "1:1",
   },
 } as const;
 

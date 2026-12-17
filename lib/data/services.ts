@@ -1,4 +1,4 @@
-/** What clients can hire me for — mirrors the services listed on LinkedIn. */
+/** What clients can hire me for. */
 export interface Service {
   name: string;
   detail: string;
@@ -6,33 +6,34 @@ export interface Service {
 
 export const services: Service[] = [
   {
-    name: "Web & product development",
-    detail:
-      "Marketing sites, portals and dashboards in React, Next.js and TypeScript — built to stay fast once real data arrives.",
+    name: "Websites and online stores",
+    detail: "Marketing sites, catalogues and shops that stay fast once real products and real visitors arrive.",
   },
   {
-    name: "SaaS & custom software",
-    detail:
-      "Multi-tenant products, role-based permissions, billing and admin tooling, front to back.",
+    name: "Custom business software",
+    detail: "Portals, dashboards and admin tools with roles, billing and reports, from the screen to the server.",
   },
   {
-    name: "Learning platforms & exam portals",
-    detail:
-      "LMS builds, SCORM playback, certificates, proctored exam flows — four years of it, not a first attempt.",
+    name: "Learning platforms and exams",
+    detail: "Courses, SCORM playback, certificates and supervised exams. I have worked on these for four years.",
   },
   {
-    name: "Vibe-code cleanup",
-    detail:
-      "AI-generated codebase that half works? I take it apart, fix the structure, and get it to something you can ship and maintain.",
+    name: "Fixing AI-built apps",
+    detail: "Your app was generated with AI and half works. I take it apart, fix the structure and get it ready to ship.",
   },
   {
-    name: "Cloud & deployment",
-    detail:
-      "AWS, Docker, PM2 and GitHub Actions pipelines, so releases stop being an event.",
+    name: "Hosting and releases",
+    detail: "AWS, Docker and automated deploys, so a release stops being an event.",
   },
   {
-    name: "SEO & performance",
-    detail:
-      "Core Web Vitals, rendering strategy, structured data and the technical work that makes pages rank.",
+    name: "Speed and search ranking",
+    detail: "Faster pages, structured data and the technical work that helps Google read your site.",
   },
+];
+
+/** How a project runs. */
+export const steps: Service[] = [
+  { name: "You send a brief", detail: "A few lines are enough: what the business does, what it needs and when." },
+  { name: "I reply with the scope", detail: "You get back what it takes and how long." },
+  { name: "You see progress every week", detail: "I own it end to end: the interface, the API, the background jobs and the deploy." },
 ];
