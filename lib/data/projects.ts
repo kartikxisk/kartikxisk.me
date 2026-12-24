@@ -149,6 +149,43 @@ export const projects: Project[] = [
     view: { x: 0, z: 0, y: 10, heading: 200, distance: 1900, tilt: 62, radius: 410 },
   },
   {
+    id: "cyberyami",
+    name: "Cyberyami",
+    line: "Cybersecurity learning and jobs for individuals",
+    title: "Learn security, prove it, get hired",
+    story:
+      "Learners take lessons and hands-on labs, earn certifications, compete in capture-the-flag events and apply for jobs, paying by Razorpay or Stripe. I have worked on it since 2023, more than anyone else on the team.",
+    points: ["Lessons and labs", "Certifications", "Capture-the-flag and jobs"],
+    stack: ["Next.js", "Express", "MongoDB", "Redis", "Socket.IO"],
+    group: "employer",
+    view: { x: -437, z: 533, y: 40, heading: 198, distance: 1650, tilt: 65, radius: 45 },
+  },
+  {
+    id: "alerisk",
+    name: "Alerisk",
+    line: "Human risk management for companies",
+    title: "Phishing tests and security training in one place",
+    story:
+      "Companies send practice phishing emails, train the people who click and watch a risk score fall, with reports for audits such as ISO 27001. Two of us build it.",
+    points: ["Phishing simulations", "Training and risk scores", "Compliance reports"],
+    stack: ["Next.js", "Express", "Prisma", "PostgreSQL", "Turborepo"],
+    group: "employer",
+    url: "https://alerisk.com/",
+    view: { x: -650, z: 695, y: 40, heading: 202, distance: 1700, tilt: 65, radius: 50 },
+  },
+  {
+    id: "lmsv2",
+    name: "Cyberyami LMS v2",
+    line: "The next learning platform, being finished for launch",
+    title: "One platform that takes each client's shape",
+    story:
+      "Every client sets its own structure, from a school district to a police force, plus its own menus, wording and look. Courses run in English, Hindi and Marathi. I am one of its two developers.",
+    points: ["Structure set per client", "Branding and wording per client", "Three languages"],
+    stack: ["Next.js", "Express", "BullMQ", "PostgreSQL"],
+    group: "employer",
+    view: { x: -455, z: 405, y: 40, heading: 194, distance: 1650, tilt: 65, radius: 40 },
+  },
+  {
     id: "lms",
     name: "Cyberyami LMS",
     line: "Course delivery for colleges and companies",

@@ -37,7 +37,7 @@ const WALL = 0;
 const ROOF = 1;
 const ROAD = 2;
 const FLIGHT_MS = 1100;
-const MAX_LIGHTS = 14;
+const MAX_LIGHTS = 16;
 
 const VERTEX = `#version 300 es
 layout(location=0) in vec2 aPos;

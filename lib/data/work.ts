@@ -1,6 +1,7 @@
 /**
  * Systems shipped during employment. Commit counts are this author's own
- * commits in each repository, measured 2022-08 → 2026-08.
+ * commits in each repository, measured in August 2026. Cyberyami Platform, Alerisk and
+ * Cyberyami LMS v2 were measured again in December 2026.
  * Product-level detail only — no internal hosts, credentials or infra layout.
  */
 export interface WorkSystem {
@@ -26,9 +27,9 @@ export const workSystems: WorkSystem[] = [
     name: "Cyberyami Platform",
     kind: "Product web app",
     summary:
-      "The main product surface: jobs board, CTF compete module, micro-learning, learner dashboards and reporting charts.",
-    stack: ["Next.js", "Redux Toolkit", "Recharts", "Socket.IO", "Express"],
-    commits: 1477,
+      "The suite for individual learners: lessons and labs, certifications, capture-the-flag events, a jobs board, micro-learning and learner dashboards, with Razorpay and Stripe payments.",
+    stack: ["Next.js", "Redux Toolkit", "Express", "MongoDB", "Redis", "Socket.IO"],
+    commits: 1636,
     years: "2023 — 2026",
   },
   {
@@ -41,12 +42,21 @@ export const workSystems: WorkSystem[] = [
     years: "2023 — 2026",
   },
   {
-    name: "Security Awareness Suite",
-    kind: "Multi-tenant SaaS",
+    name: "Alerisk",
+    kind: "Human risk management SaaS",
     summary:
-      "Tenant-isolated training and phishing-simulation platform built as a Turborepo monorepo with shared typed contracts, a shared component library and end-to-end tests.",
-    stack: ["TypeScript", "Turborepo", "pnpm", "Zod", "shadcn/ui", "Playwright"],
-    commits: 229,
+      "Multi-tenant phishing simulations, security awareness training, risk scoring and compliance reporting, built as a Turborepo monorepo with shared typed contracts, a shared component library and end-to-end tests.",
+    stack: ["TypeScript", "Next.js", "Express", "Prisma", "PostgreSQL", "Turborepo", "Playwright"],
+    commits: 324,
+    years: "2026",
+  },
+  {
+    name: "Cyberyami LMS v2",
+    kind: "Multi-tenant LMS",
+    summary:
+      "The next learning platform, being finished for launch. Each client configures its own hierarchy, navigation, branding and wording; courses run in English, Hindi and Marathi.",
+    stack: ["TypeScript", "Next.js", "Express", "BullMQ", "PostgreSQL", "Turborepo"],
+    commits: 123,
     years: "2026",
   },
   {

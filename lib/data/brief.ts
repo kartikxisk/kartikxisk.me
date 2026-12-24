@@ -50,6 +50,9 @@ export const kinds: Kind[] = [
     needs: [
       { id: "progress", label: "tracks every learner", project: "lms" },
       { id: "exams", label: "runs supervised exams", project: "exams" },
+      { id: "shape", label: "adapts to each client", project: "lmsv2" },
+      { id: "security", label: "trains staff on security", project: "alerisk" },
+      { id: "sell", label: "sells courses to learners", project: "cyberyami" },
     ],
   },
   {

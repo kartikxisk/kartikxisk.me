@@ -92,21 +92,26 @@ export const Work = () => (
     <div className="bg-paper-3">
       <div className="wrap grid gap-12 py-20 md:py-28 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <div>
-          <h2 className="title-1 max-w-[12ch]">Four years on one learning platform</h2>
+          <h2 className="title-1 max-w-[13ch]">Four years building software people learn on</h2>
           <p className="mt-6 max-w-[44ch] text-lg leading-7 text-ink-2">
-            In my day job I build the software colleges and companies teach on. These are employer products, so I describe them instead of
-            showing them.
+            In my day job I build cybersecurity learning products: a suite for individual learners, security training for companies and
+            learning platforms for colleges. They belong to my employer, so I describe them instead of showing them.
           </p>
         </div>
         <div className="border-t border-ink/15">
           {projects
             .filter((p) => p.group === "employer")
             .map((p) => (
-              <article key={p.id} id={p.id} className="scroll-mt-8 border-b border-ink/15 py-8">
-                <p className="text-ink-3">
-                  <span className="font-medium text-ink">{p.name}</span>, {p.line.charAt(0).toLowerCase() + p.line.slice(1)}
-                </p>
-                <h3 className="title-2 mt-2">{p.title}</h3>
+              <article key={p.id} id={p.id} className="scroll-mt-8 border-b border-ink/15 py-7">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-6">
+                  <h3 className="title-3 font-medium">{p.name}</h3>
+                  {p.url && (
+                    <span className="-my-3">
+                      <OutLink href={p.url}>Visit {host(p.url)}</OutLink>
+                    </span>
+                  )}
+                </div>
+                <p className="text-ink-3">{p.line}</p>
                 <p className="mt-3 max-w-[60ch] text-ink-2">{p.story}</p>
               </article>
             ))}

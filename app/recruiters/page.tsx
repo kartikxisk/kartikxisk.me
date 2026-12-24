@@ -101,7 +101,7 @@ export default function Recruiters() {
               </ol>
             </Section>
 
-            <Section title="Systems in production" note="Employer products I contributed to from 2022 to 2026. Commit counts are my own.">
+            <Section title="Products at work" note="Employer products I contributed to from 2022 to 2026. Commit counts are my own.">
               <ul className="-mt-6">
                 {workSystems.map((system) => (
                   <li key={system.name} className="border-b border-ink/10 py-6 last:border-0">
