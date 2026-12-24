@@ -227,5 +227,6 @@ export const projectById = Object.fromEntries(projects.map((p) => [p.id, p])) as
 export const otherWork: { name: string; line: string; url?: string }[] = [
   { name: "Savant Solutions", line: "Business consulting firm, ten service pages", url: "https://savantsolutions.in/" },
   { name: "ZenCap Fund", line: "SEBI-registered investment fund", url: "https://zencapfund.com/" },
+  { name: "WissenHive", line: "Company site for my employer, a cybersecurity training firm", url: "https://wissenhive.com/" },
   { name: "Belsync", line: "E-commerce and point-of-sale software" },
 ];
